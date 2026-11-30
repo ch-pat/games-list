@@ -3698,5 +3698,15 @@
   "Golem Quest": {
     "_lookup_complete": true,
     "_cover_lookup_complete": true
+  },
+  "Monster Hunter Outlanders": {
+    "_lookup_complete": true,
+    "release_date": "2026-10-29",
+    "release_year": 2026,
+    "_cover_lookup_complete": true,
+    "cover": "images/covers/d0438b5d06b204d7.png",
+    "cover_url": "https://cdn2.steamgriddb.com/grid/2c39f145913c0198cab02608570d120f.png",
+    "cover_source": "https://www.steamgriddb.com/game/5503126",
+    "cover_provider": "SteamGridDB"
   }
 }
