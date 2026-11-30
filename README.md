@@ -66,6 +66,23 @@ In the repository's **Settings → Pages**, select **Deploy from a branch**, cho
 
 ## Editing workflow
 
+Add a game and run the complete workflow (enrichment, site build, push to `main`,
+and publication to `gh-pages`) with:
+
+```sh
+./gamelist.py add "Monster Hunter Outlanders"
+```
+
+The command requires a clean working tree on an up-to-date `main` branch, Git
+push access to the configured remote, Hugo, and `STEAMGRIDDB_API_KEY` when new
+covers need to be fetched. Set `HUGO_BASE_URL` to override the base URL in
+`hugo.toml`. The title is added with the current year as its Played year.
+
+The command dispatcher uses subcommands, so additional catalogue commands can
+be added to `gamelist.py` in the future.
+
+For manual editing and publishing:
+
 ```sh
 python scripts/edit_games.py  # Edit games with a local editor
 python scripts/enrich_games.py  # Download cover art for any added games
